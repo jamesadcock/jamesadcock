@@ -2,7 +2,7 @@
 
 ### 🚀 Software Engineer | ML Explorer | Game Builder | Robot Tinkerer | Security Enthusiast  
 
-I’m a UK-based senior software engineer who loves building things — whether that’s **machine-learning tools**, **video games**, **robotics experiments**, or **secure, scalable systems**.
+I’m a UK-based software engineer who loves building things — whether that’s **machine-learning tools**, **video games**, **robotics experiments**, or **secure, scalable systems**.
 
 I enjoy solving hard problems, experimenting with new technologies, and creating projects that blend creativity with engineering.
 
@@ -46,16 +46,15 @@ Security-driven engineering — from AWS security posture to threat models and s
 # 🛠️ Tech I Work With
 
 **Languages:**  
-TypeScript, JavaScript, Node.js, Python, Go, SQL, Bash
+TypeScript, JavaScript, Node.js, Python, C#, Java
 
 **Cloud / Infra:**  
 AWS (Lambda, DynamoDB, EventBridge, S3, API Gateway, Step Functions, CDK)
 
 **Frameworks & Tools:**  
 React, Next.js, Expo, React Native  
-Serverless, Docker, Jest, Playwright  
-Auth0 / OIDC, OAuth2  
-GitHub Actions, Terraform, Nx
+Serverless, Docker, Jest, PyTorch
+Auth0 / OIDC, OAuth2, GitHub Actions and much more ...
 
 **Special Interests:**  
 Machine Learning (TS + Python), Simulation, Distributed Systems, Game Engines, Security Engineering
@@ -64,22 +63,19 @@ Machine Learning (TS + Python), Simulation, Distributed Systems, Game Engines, S
 
 # 🌟 Featured Projects
 
-### 🔥 ML in TypeScript  
-Custom TypeScript-native ML library — regression, gradient descent, neural nets.
-
 ### 🎮 Game Projects  
-A collection of experimental prototypes: physics, puzzles, leaderboard systems, multiplayer flows.
+Checkout Murder Death kill at [itch.io](https://codedragons.itch.io/murder-death-kill)
 
 ### 📡 Event-Driven Architectures  
 Production-grade AWS serverless systems using event sourcing, CQRS, observability, and DDD.
 
+### 🔥 ML in TypeScript  
+Custom TypeScript-native ML library — regression, gradient descent, neural nets.
+
 ---
 
 # 📬 Connect With Me
-- 💼 **LinkedIn:** *(add your link here)*  
+- 💼 **[LinkedIn](https://www.linkedin.com/in/james-adcock-4b66a0b8/)**
 - 🧑‍💻 **GitHub:** you're already here!  
 
 ---
-
-## 💡 Fun Fact  
-When I’m not coding, I’m experimenting with ML ideas, prototyping games, or teaching small robots to do things they *definitely shouldn’t be able to do*.
