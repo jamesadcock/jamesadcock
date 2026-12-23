@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/midnight.webp">
-  <img src="./assets/sunset.webp" width="100%" alt="James Adcock — a little yellow robot and a dragon watch a steam train cross an English valley.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/midnight.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sunset.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/midnight-motion.webp">
+  <img src="./assets/sunset-motion.webp" width="100%" alt="James Adcock — a robot in a windswept red scarf and a little dragon watch a steam train cross the valley under twinkling stars.">
 </picture>
 
 <p align="center">
