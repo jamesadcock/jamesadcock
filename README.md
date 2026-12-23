@@ -1,81 +1,62 @@
-# 👋 Hi, I’m **James Adcock**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/midnight.webp">
+  <img src="./assets/sunset.webp" width="100%" alt="James Adcock — a little yellow robot and a dragon watch a steam train cross an English valley.">
+</picture>
 
-### 🚀 Software Engineer | ML Explorer | Game Builder | Robot Tinkerer | Security Enthusiast  
-
-I’m a UK-based software engineer who loves building things — whether that’s **machine-learning tools**, **video games**, **robotics experiments**, or **secure, scalable systems**.
-
-I enjoy solving hard problems, experimenting with new technologies, and creating projects that blend creativity with engineering.
-
----
-
-# 🏷️ Badges & Stats
-
-### 📊 GitHub Stats  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JamesAdcock&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <strong>UK software engineer</strong> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/james-adcock-4b66a0b8/">LinkedIn ↗</a>
 </p>
 
-### 🔥 GitHub Streak  
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=JamesAdcock&theme=tokyonight" alt="GitHub Streak" />
+  I build <a href="https://github.com/jamesadcock/step-functions-lambda-router">event-driven systems on AWS</a>, write <a href="https://github.com/jamesadcock/llm-playground/blob/main/src/models/gpt2/multiHeadAttention.py">attention layers in PyTorch</a> and tinker with robots.<br>
+  My favourite event trigger? A pub jukebox.
 </p>
 
-### 🏆 GitHub Trophies  
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JamesAdcock&theme=tokyonight&margin-w=15" alt="GitHub Trophies" />
+  <a href="https://github.com/jamesadcock/metis"><img src="./assets/metis.webp" width="32%" alt="Metis — machine learning in TypeScript"></a>
+  <a href="https://github.com/jamesadcock/ukstats"><img src="./assets/uk-stats.webp" width="32%" alt="UK Stats — explore the public data project"></a>
+  <a href="https://codedragons.itch.io/murder-death-kill"><img src="./assets/murder-death-kill.webp" width="32%" alt="Murder Death Kill — play the Unity puzzle RPG on itch.io (18+)"></a>
 </p>
 
----
+**[Metis](https://github.com/jamesadcock/metis)** is my machine learning library, built from scratch in TypeScript. The neural network [reads handwritten digits](https://github.com/jamesadcock/metis/blob/main/src/lib/train.ts). The pizza in the picture? [That’s test data](https://github.com/jamesadcock/metis/blob/main/src/lib/linear-regression/linear-regression.test.ts).
 
-# 🧠 Interests & Passions
+**[UK Stats](https://github.com/jamesadcock/ukstats)** is for the moment you read a headline and think, *compared with when?* You can track house prices and [A&E waits](https://github.com/jamesadcock/ukstats/blob/main/lib/nhse/mappings.ts) over time and check the original figures.
 
-### 🤖 Machine Learning  
-Exploring models, building ML tools, and creating ML education content in TypeScript + Python.
+**[Murder Death Kill](https://codedragons.itch.io/murder-death-kill) (18+)** is a puzzle RPG I built in Unity. You’re looking for your missing brother. I was looking for [the save files that vanished between builds](https://itch.io/blog/692964/saving-game-data-for-web-based-games-hosted-in-itchio-and-built-in-unity).
 
-### 🎮 Game Development  
-Working on multiple game ideas — from mobile experiences to procedural generation and multiplayer systems.
+<img src="./assets/railway.svg" width="100%" alt="A steam train crosses the valley under the stars.">
 
-### 🦾 Robotics  
-Experimenting with motors, sensors, pathfinding, and automating anything that moves.
+<details>
+<summary><strong>Play Last Train Home</strong> · 30s puzzle</summary>
 
-### 🔐 Information Security  
-Security-driven engineering — from AWS security posture to threat models and secure app design.
+The dragon has wired the railway signals to the pub jukebox. The robot has one coin. **Turn all three signals green** so they can catch the last train.
 
----
+The signals start at **1 red · 2 green · 3 red**. Each beat flips the numbered signal from red to green or back again. Pick a record.
 
-# 🛠️ Tech I Work With
+<details>
+<summary><code>1 2 3 1</code> &nbsp; Cold Start Blues</summary>
 
-**Languages:**  
-TypeScript, JavaScript, Node.js, Python, C#, Java
+**Red · Red · Green.** The driver puts the kettle back on. The coin rolls out. Try another record.
 
-**Cloud / Infra:**  
-AWS (Lambda, DynamoDB, EventBridge, S3, API Gateway, Step Functions, CDK)
+</details>
 
-**Frameworks & Tools:**  
-React, Next.js, Expo, React Native  
-Serverless, Docker, Jest, PyTorch
-Auth0 / OIDC, OAuth2, GitHub Actions and much more ...
+<details>
+<summary><code>2 1 3 2</code> &nbsp; Loose Lip Jive</summary>
 
-**Special Interests:**  
-Machine Learning (TS + Python), Simulation, Distributed Systems, Game Engines, Security Engineering
+**Green · Green · Green.** The whistle blows. Two tickets, one window seat.
 
----
+![The robot and dragon asleep together on the last train home.](./assets/last-train.webp)
 
-# 🌟 Featured Projects
+That song works in *Murder Death Kill* too. Put it on the tavern jukebox, then talk to Dylan.
 
-### 🎮 Game Projects  
-Checkout Murder Death kill at [itch.io](https://codedragons.itch.io/murder-death-kill)
+</details>
 
-### 📡 Event-Driven Architectures  
-Production-grade AWS serverless systems using event sourcing, CQRS, observability, and DDD.
+<details>
+<summary><code>3 1 2 3</code> &nbsp; Take the ReLU Train</summary>
 
-### 🔥 ML in TypeScript  
-Custom TypeScript-native ML library — regression, gradient descent, neural nets.
+**Green · Red · Red.** The dragon taps a claw to the beat. The coin rolls out. Try another record.
 
----
+</details>
 
-# 📬 Connect With Me
-- 💼 **[LinkedIn](https://www.linkedin.com/in/james-adcock-4b66a0b8/)**
-- 🧑‍💻 **GitHub:** you're already here!  
-
----
+</details>
